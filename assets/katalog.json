@@ -1,0 +1,10 @@
+[
+  {"id": 1, "nama": "Buku Tulis 38 Lembar", "harga": 5000, "kategori": "Buku"},
+  {"id": 2, "nama": "Buku Gambar A4", "harga": 7500, "kategori": "Buku"},
+  {"id": 3, "nama": "Pulpen Hitam", "harga": 3500, "kategori": "Alat tulis"},
+  {"id": 4, "nama": "Pensil 2B", "harga": 2500, "kategori": "Alat tulis"},
+  {"id": 5, "nama": "Penghapus", "harga": 2000, "kategori": "Alat tulis"},
+  {"id": 6, "nama": "Penggaris 30 cm", "harga": 4000, "kategori": "Alat tulis"},
+  {"id": 7, "nama": "Map Plastik", "harga": 3000, "kategori": "Perlengkapan"},
+  {"id": 8, "nama": "Stapler Kecil", "harga": 15000, "kategori": "Perlengkapan"}
+]
